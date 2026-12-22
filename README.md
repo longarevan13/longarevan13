@@ -4,7 +4,7 @@ Associate SysAdmin in the St. Louis area. I keep a manufacturer's Windows, netwo
 
 ## What I build
 
-- **[homelab](https://github.com/longarevan13/homelab)**: how my lab is designed and run. Four tiers with one naming scheme, encrypted Proxmox Backup Server with an off-site cloud copy and a full-destruction recovery plan, a self-hosted password vault defended in depth, admin interfaces kept off the internet, a written change process, and AI-assisted operations with guardrails.
+- **[proxmox-homelab-portfolio](https://github.com/longarevan13/proxmox-homelab-portfolio)**: how my lab is designed and run. Four tiers with one naming scheme, encrypted Proxmox Backup Server with an off-site cloud copy and a full-destruction recovery plan, a self-hosted password vault defended in depth, admin interfaces kept off the internet, a written change process, and AI-assisted operations with guardrails.
 - **[two-person-deploy-gate](https://github.com/longarevan13/two-person-deploy-gate)**: a Bash release gate that enforces "a second person approves every production deploy" on the server itself, for GitHub plans without protected environments. Checksums, health checks, automatic rollback, 27-check test suite.
 - **proxmox-mcp** (private): a Node.js MCP server with about 90 tools that lets an AI assistant inspect and operate the lab (Proxmox, Docker, TrueNAS, Pi-hole, Home Assistant, backups, GitHub) behind a client allow-list.
 
